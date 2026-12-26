@@ -1,0 +1,42 @@
+{"at":"2026-12-21T02:42:41+00:00","service":"resolve","attempt":1,"outcome":"success","latency_s":3.461,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:41+00:00","service":"repolens","attempt":1,"outcome":"cold_start","latency_s":21.233,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:41+00:00","service":"sunrise","attempt":1,"outcome":"error","latency_s":30.052,"detail":"URLError"}
+{"at":"2026-12-21T02:42:41+00:00","service":"get2themoney","attempt":1,"outcome":"success","latency_s":3.325,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:41+00:00","service":"seedmind","attempt":1,"outcome":"success","latency_s":0.163,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:41+00:00","service":"metamorph","attempt":1,"outcome":"success","latency_s":0.259,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:41+00:00","service":"context-profiler","attempt":1,"outcome":"success","latency_s":0.169,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:51+00:00","service":"seedmind","attempt":2,"outcome":"success","latency_s":0.03,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:51+00:00","service":"context-profiler","attempt":2,"outcome":"success","latency_s":0.041,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:51+00:00","service":"metamorph","attempt":2,"outcome":"success","latency_s":0.026,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:54+00:00","service":"get2themoney","attempt":2,"outcome":"success","latency_s":1.58,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:42:54+00:00","service":"resolve","attempt":2,"outcome":"success","latency_s":0.53,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:43:12+00:00","service":"repolens","attempt":2,"outcome":"success","latency_s":0.079,"detail":"HTTP 200"}
+{"at":"2026-12-21T02:43:21+00:00","service":"sunrise","attempt":2,"outcome":"error","latency_s":30.014,"detail":"URLError"}
+{"at":"2026-12-21T09:45:20+00:00","service":"resolve","attempt":1,"outcome":"success","latency_s":3.121,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:20+00:00","service":"repolens","attempt":1,"outcome":"error","latency_s":0.179,"detail":"HTTP 429"}
+{"at":"2026-12-21T09:45:20+00:00","service":"sunrise","attempt":1,"outcome":"error","latency_s":30.032,"detail":"URLError"}
+{"at":"2026-12-21T09:45:20+00:00","service":"get2themoney","attempt":1,"outcome":"success","latency_s":3.513,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:20+00:00","service":"seedmind","attempt":1,"outcome":"success","latency_s":0.156,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:20+00:00","service":"metamorph","attempt":1,"outcome":"success","latency_s":0.327,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:20+00:00","service":"context-profiler","attempt":1,"outcome":"success","latency_s":0.241,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:30+00:00","service":"seedmind","attempt":2,"outcome":"success","latency_s":0.107,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:30+00:00","service":"repolens","attempt":2,"outcome":"error","latency_s":0.051,"detail":"HTTP 429"}
+{"at":"2026-12-21T09:45:30+00:00","service":"context-profiler","attempt":2,"outcome":"success","latency_s":0.1,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:30+00:00","service":"metamorph","attempt":2,"outcome":"success","latency_s":0.099,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:33+00:00","service":"resolve","attempt":2,"outcome":"success","latency_s":0.471,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:45:34+00:00","service":"get2themoney","attempt":2,"outcome":"success","latency_s":0.599,"detail":"HTTP 200"}
+{"at":"2026-12-21T09:46:00+00:00","service":"sunrise","attempt":2,"outcome":"error","latency_s":30.031,"detail":"URLError"}
+{"at":"2026-12-21T19:42:19+00:00","service":"resolve","attempt":1,"outcome":"success","latency_s":3.139,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:19+00:00","service":"repolens","attempt":1,"outcome":"error","latency_s":0.249,"detail":"HTTP 429"}
+{"at":"2026-12-21T19:42:19+00:00","service":"sunrise","attempt":1,"outcome":"error","latency_s":30.046,"detail":"URLError"}
+{"at":"2026-12-21T19:42:19+00:00","service":"get2themoney","attempt":1,"outcome":"success","latency_s":3.102,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:19+00:00","service":"seedmind","attempt":1,"outcome":"success","latency_s":0.209,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:19+00:00","service":"metamorph","attempt":1,"outcome":"success","latency_s":0.207,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:19+00:00","service":"context-profiler","attempt":1,"outcome":"success","latency_s":0.549,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:29+00:00","service":"metamorph","attempt":2,"outcome":"success","latency_s":0.038,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:29+00:00","service":"seedmind","attempt":2,"outcome":"success","latency_s":0.049,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:29+00:00","service":"repolens","attempt":2,"outcome":"error","latency_s":0.054,"detail":"HTTP 429"}
+{"at":"2026-12-21T19:42:30+00:00","service":"context-profiler","attempt":2,"outcome":"success","latency_s":0.041,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:32+00:00","service":"get2themoney","attempt":2,"outcome":"success","latency_s":0.733,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:32+00:00","service":"resolve","attempt":2,"outcome":"success","latency_s":0.455,"detail":"HTTP 200"}
+{"at":"2026-12-21T19:42:59+00:00","service":"sunrise","attempt":2,"outcome":"error","latency_s":30.026,"detail":"URLError"}
